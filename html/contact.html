@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+        <nav>
+            <ul class="sidebar">
+                <li onclick=hideSidebar><a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+             <ul>
+                <li><a href="index.html">Harshit</a></li>
+                <li class="hideOnMobile"><a href="index.html">Home</a></li>
+                <li class="hideOnMobile"><a href="about.html">About</a></li>
+                <li class="hideOnMobile"><a href="services.html">Services</a></li>
+                <li class="hideOnMobile"><a href="contact.html">Contact</a></li>
+                <li onclick=showSidebar(); class="ss"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+</a>
+
+            </ul>
+        </nav>
+        <script>
+            function showSidebar(){
+                const sidebar = document.querySelector('.sidebar')
+                sidebar.style.display = 'flex'
+            }
+                function hideSidebar(){
+                const sidebar = document.querySelector('.sidebar')
+                sidebar.style.display = 'none'
+                }
+        </script>
+   
+</body>
+
+</html>
+<body>
+    <section class="contact-section">
+        <div class="contact-bg">
+            <h2><a href="">Contact Us</a></h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur molestias accusamus dicta. Sequi ab aliquam, repellendus iusto quasi voluptatum ipsam quia sint consequuntur eius soluta tenetur alias asperiores. Nulla, quos!</p>
+        </div>
+        <div class="contact-body">
+            <div class="contact-info">
+                <div>
+                    <span><i class="fa-solid fa-phone"></i></span>
+                    <span>Phone No.</span>
+                    <span>+91 9458XXXXX0</span>
+                </div>
+                <div>
+                    <span><i class="fa-solid fa-envelope"></i></span>
+                    <span>Email ID</span>
+                    <span>abcd@Email.com</span>
+                </div>
+                <div>
+                    <span><i class="fa-solid fa-building"></i></span>
+                    <span>Address</span>
+                    <span>champawat, U.K, India</span>
+                </div>
+                <div>
+                    <span><i class="fa-solid fa-clock"></i></span>
+                    <span>Service Time</span>
+                    <span>Mon-Sat(8a.m-8p.m)</span>
+                </div>
+            </div>
+        </div>
+        <div class="contact-form">
+            <form action="">
+                <h2>Get In Touch !</h2>
+                <div>
+                    <input type="text" placeholder="First name" class="form-input">
+                    <input type="text" placeholder="Last name" class="form-input">
+                </div>
+                <div>
+                    <input type="email" placeholder="Email" class="form-input" required>
+                    <input type="text" placeholder="Phone No." class="form-input">
+                </div>
+                <textarea name="Msg" id="" cols="30" rows="10" placeholder="Message !" class="form-input"></textarea>
+                <input type="submit" value="Send Message" class="send-btn">
+            </form>
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2988339.435717495!2d78.48391256537276!3d29.561117508596016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3909dcc202279c09%3A0x7c43b63689cc005!2sUttarakhand!5e0!3m2!1sen!2sin!4v1778395170961!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+        <div class="contact-footer">
+            <h3>Follow Us!</h3>
+            <div class="social-links">
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+                <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                <a href=""><i class="fa-brands fa-twitter"></i></a>
+                <a href=""><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </section>
+</body>
